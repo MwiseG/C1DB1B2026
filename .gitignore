@@ -1,9 +1,10 @@
 .ipynb_checkpoints/
 __pycache__/
 *.py[cod]
-*$py.class
+*.class
 build_workshops.py
 .DS_Store
 *.tmp
 solution_m*.ipynb
+!solution_m1.ipynb
 VGRPortfolioData.csv
